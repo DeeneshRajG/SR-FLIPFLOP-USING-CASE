@@ -37,7 +37,7 @@ The maximum possible groupings of adjacent ones are already shown in the figure.
 **PROGRAM**
 
 Program for flipflops and verify its truth table in quartus using Verilog programming. 
-~~~
+```
 module SR_FlipFlop (
     input  clk,
     input  S,
@@ -58,7 +58,7 @@ always @(posedge clk) begin
 end
 
 endmodule
-~~~
+```
 
 
 Developed by: Deenesh Raj G
